@@ -1,0 +1,1 @@
+This project is the final one of the JavaScript foundations on The Odin Project.
