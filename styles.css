@@ -1,6 +1,9 @@
 #container {
    display: flex;
-   width: auto;
-   height: fit-content;
-   flex-wrap: wrap;
+   width:stretch;
+   aspect-ratio: 1 / 1;
+}
+
+.square {
+   flex: 1;
 }
