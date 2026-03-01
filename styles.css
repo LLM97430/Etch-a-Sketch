@@ -1,9 +1,23 @@
 #container {
    display: flex;
-   width:stretch;
-   aspect-ratio: 1 / 1;
+   flex-wrap: wrap;
+   aspect-ratio: 1;
+}
+
+.square-columns div {
+   flex-direction: column;
+}
+
+
+.square-columns {
+   border-style: solid;
+   flex-direction: column;
+   flex:1;
+   display: flex;
 }
 
 .square {
    flex: 1;
+   background-color: purple;
+   border-style: solid;
 }
