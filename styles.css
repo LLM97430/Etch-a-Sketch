@@ -8,10 +8,6 @@
    flex-direction: column;
 }
 
-.square-rows div {
-   flex-direction: row;
-}
-
 .square-columns {
    flex-direction: column;
    flex:1;
